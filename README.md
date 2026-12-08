@@ -46,7 +46,7 @@
   In this paper, we reviews the morphological features, locomotion mechanisms of flying fish and relevant biomimetic research works.
 - **[[RAL-2026]](https://ieeexplore.ieee.org/document/11434503) Enabling High-Speed Taxiing Motion in a Bionic Robotic Fish Using a Compliant Passive Joint**  
   In this paper, we introduce a new strategy of cross-medium locomotion by mimicking the taxiing motion of flying fish.
-- **[[RAL-2026]](https://ieeexplore.ieee.org/document/11434503) Morphological Effects of Caudal Fins on Hydrodynamic Performance of Robotic Fish: From Submerged Swimming to Surface Taxiing**  
+- **[[RAL-2026]](https://ieeexplore.ieee.org/document/11829846) Morphological Effects of Caudal Fins on Hydrodynamic Performance of Robotic Fish: From Submerged Swimming to Surface Taxiing**  
   This work elucidate the hydrodynamic mechanisms associated with the flying fish's asymmetrical caudal fin and provide valuable design guidelines for next-generation cross-medium robotic systems.
   
 <hr><!--横线-->
